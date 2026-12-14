@@ -1,0 +1,3 @@
+# Canonical host: www. Every real route is prerendered to its own HTML file,
+# so there is no SPA catch-all (it would turn 404s into soft 404s).
+https://fairclaimfoundation.org/*   https://www.fairclaimfoundation.org/:splat   301!
